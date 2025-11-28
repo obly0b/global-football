@@ -1,0 +1,16 @@
+Készítő neve: Németh Richárd
+Weboldal címe: (Ide másold be a GitHub Pages linket, ha feltöltöd, vagy hagyd üresen)
+Téma leírása: A weboldal a nemzetközi labdarúgás világával foglalkozik, bemutatva a legfontosabb ligákat, a Bajnokok Ligáját és a friss híreket. Célja, hogy átfogó képet adjon a foci szerelmeseinek.
+
+JavaScript kód leírása:
+A beadando.js fájl két fő funkciót lát el:
+1. Űrlap validálás: A Kapcsolat oldalon található regisztrációs űrlapot ellenőrzi. 5 mezőt vizsgál (név, email, életkor, liga választás, ászf), és csak akkor engedi a beküldést, ha minden helyes. Hiba esetén jelzi a felhasználónak.
+2. Kvíz játék: A Kvíz oldalon egy interaktív kérdezz-felelek játékot valósít meg, amely számolja a helyes válaszokat és a végén kiírja az eredményt.
+
+Betűtípus:
+Google Fonts: 'Roboto' (https://fonts.google.com/specimen/Roboto)
+
+Források:
+- Képek: Sportal.hu, Google Képek
+- Szöveges tartalom: Saját gyűjtés és szerkesztés
+- Segítség: A kódolás során és a hibák javításában mesterséges intelligencia (AI) segítségét vettem igénybe a szintaxis ellenőrzéséhez és a Grid rendszer kialakításához.

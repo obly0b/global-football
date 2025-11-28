@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Németh Richárd">
+    <link rel="stylesheet" href="beadando.css">
+    <script src="beadando.js" defer></script>
+    <title>Global Football World - Kvíz</title>
+</head>
+<body>
+    <header>
+        <div class="logo">Global Football World</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="bajnokok_ligaja.html">Bajnokok Ligája</a></li>
+                <li><a href="ligak.html">Top Ligák</a></li>
+                <li><a href="kviz.html" class="active">Kvíz</a></li>
+                <li><a href="kapcsolat.html">Kapcsolat & Regisztráció</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="quiz-container">
+            <h1>Labdarúgás Tudáspróba</h1>
+            <p>Válaszolj az alábbi 5 kérdésre, majd kattints a kiértékelés gombra!</p>
+            
+            <form id="simpleQuiz">
+                <div class="question-block" id="block-q1">
+                    <h3>1. Ki nyerte a 2022-es világbajnokságot?</h3>
+                    <label><input type="radio" name="q1" value="francia"> Franciaország</label><br>
+                    <label><input type="radio" name="q1" value="argentin"> Argentína</label><br>
+                    <label><input type="radio" name="q1" value="brazil"> Brazília</label>
+                </div>
+
+                <div class="question-block" id="block-q2">
+                    <h3>2. Melyik csapat stadionja az Old Trafford?</h3>
+                    <label><input type="radio" name="q2" value="mancity"> Manchester City</label><br>
+                    <label><input type="radio" name="q2" value="manutd"> Manchester United</label><br>
+                    <label><input type="radio" name="q2" value="liverpool"> Liverpool</label>
+                </div>
+
+                <div class="question-block" id="block-q3">
+                    <h3>3. Hány percig tart egy hivatalos félidő?</h3>
+                    <label><input type="radio" name="q3" value="45"> 45 perc</label><br>
+                    <label><input type="radio" name="q3" value="90"> 90 perc</label><br>
+                    <label><input type="radio" name="q3" value="40"> 40 perc</label>
+                </div>
+
+                <div class="question-block" id="block-q4">
+                    <h3>4. Melyik országban van a La Liga?</h3>
+                    <label><input type="radio" name="q4" value="olasz"> Olaszország</label><br>
+                    <label><input type="radio" name="q4" value="nemet"> Németország</label><br>
+                    <label><input type="radio" name="q4" value="spanyol"> Spanyolország</label>
+                </div>
+
+                <div class="question-block" id="block-q5">
+                    <h3>5. Ki nyerte a legtöbb Aranylabdát?</h3>
+                    <label><input type="radio" name="q5" value="messi"> Lionel Messi</label><br>
+                    <label><input type="radio" name="q5" value="ronaldo"> Cristiano Ronaldo</label><br>
+                    <label><input type="radio" name="q5" value="pele"> Pelé</label>
+                </div>
+
+                <button type="button" id="submit-quiz">Eredmény megtekintése</button>
+            </form>
+
+            <div id="quiz-result" class="hidden">
+                <h2>Eredményed: <span id="score-text"></span></h2>
+                <p id="feedback-text"></p>
+                <button id="retry-btn">Újra próbálom</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Németh Richárd.</p>
+    </footer>
+</body>
+</html>

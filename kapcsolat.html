@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Németh Richárd">
+    <link rel="stylesheet" href="beadando.css">
+    <script src="beadando.js" defer></script>
+    <title>Global Football World - Kapcsolat</title>
+</head>
+<body>
+    <header>
+        <div class="logo">Global Football World</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="bajnokok_ligaja.html">Bajnokok Ligája</a></li>
+                <li><a href="ligak.html">Top Ligák</a></li>
+                <li><a href="kviz.html">Kvíz</a></li>
+                <li><a href="kapcsolat.html" class="active">Kapcsolat & Regisztráció</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h1>Csatlakozz a Szurkolói Klubhoz!</h1>
+            <p>Regisztrálj, hogy értesülj a legfrissebb hírekről. (A csillaggal jelölt mezők kitöltése kötelező)</p>
+
+            <form id="regForm" action="#" method="post" novalidate>
+                
+                <div class="form-group">
+                    <label for="nev">Teljes név:*</label>
+                    <input type="text" id="nev" name="nev" placeholder="Pl. Kovács János" required>
+                    <span class="error-msg" id="nevError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail cím:*</label>
+                    <input type="email" id="email" name="email" placeholder="pelda@email.com" required>
+                    <span class="error-msg" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="eletkor">Életkor (év):</label>
+                    <input type="number" id="eletkor" name="eletkor" min="10" max="99">
+                </div>
+
+                <div class="form-group">
+                    <label for="datum">Regisztráció dátuma:</label>
+                    <input type="date" id="datum" name="datum">
+                </div>
+
+                <div class="form-group">
+                    <label for="csapat">Melyik ligát követed leginkább?</label>
+                    <select id="csapat" name="csapat">
+                        <option value="">-- Válassz egy ligát --</option>
+                        <option value="pl">Premier League</option>
+                        <option value="laliga">La Liga</option>
+                        <option value="bundesliga">Bundesliga</option>
+                        <option value="seriea">Serie A</option>
+                        <option value="nb1">NB I</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Szeretnél SMS értesítést?</label>
+                    <div class="radio-group">
+                        <input type="radio" id="igen" name="sms" value="igen">
+                        <label for="igen">Igen</label>
+                        
+                        <input type="radio" id="nem" name="sms" value="nem" checked>
+                        <label for="nem">Nem</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <input type="checkbox" id="aszf" name="aszf" required>
+                    <label for="aszf">Elfogadom az adatkezelési tájékoztatót.*</label>
+                    <span class="error-msg" id="aszfError"></span>
+                </div>
+
+                <button type="submit" id="submitBtn">Regisztráció elküldése</button>
+            </form>
+            
+            <div id="sikeresUzenet" class="hidden">
+                <h3>Sikeres regisztráció!</h3>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Németh Richárd.</p>
+    </footer>
+</body>
+</html>
